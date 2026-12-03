@@ -15,7 +15,11 @@ A beginner-friendly Python automation project that organizes files into categori
 * **Language:** Python
 * **Modules:** `os`, `shutil`
 
-## 📂 Example
+## 📂 Example   
+
+
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/d11d3464-f1f7-4876-8447-ffde01a6af39" />
+
 
 Before running:
 
